@@ -1,9 +1,9 @@
-# Package name
+# Theoretical reasoning
 <pre>
-  pip install package-name
+  pip install theoretical-reasoning
 </pre>
 Then:
 ```Python
   # Python
-  import package_name
+  import theoretical_reasoning
 ```
